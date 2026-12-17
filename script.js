@@ -1,9 +1,4 @@
 
-const API_URL = "https://script.google.com/macros/s/AKfycby2HPP6OPAMZP01qODVtRexUhAbQQ8Y5Zq8dGuRoBh7E-YEHhvhKhLky2Ok-iLNoiN3/exec";
-
-const TOTAL_ANGGARAN = 350000000;
-
-
 // Mengambil data menggunakan JSONP
 function ambilJSONP(url, callbackName, callback, pesanGagal) {
     const script = document.createElement("script");
