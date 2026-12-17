@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Transparansi APBDes</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Dashboard Transparansi APBDes</h1>
+        <p>Informasi Pembangunan Jalan Desa</p>
+    </header>
+
+    <main>
+
+        <section class="ringkasan">
+            <div class="card">
+                <h3>Total Anggaran</h3>
+                <p>Rp350.000.000</p>
+            </div>
+
+            <div class="card">
+                <h3>Panjang Jalan</h3>
+                <p>1,2 KM</p>
+            </div>
+
+            <div class="card">
+                <h3>Realisasi Dana</h3>
+                <p id="totalRealisasi">Rp0</p>
+            </div>
+
+            <div class="card">
+                <h3>Persentase Realisasi</h3>
+                <p id="persentase">0%</p>
+            </div>
+        </section>
+
+
+        
+        <section class="panel">
+            <h2>Dokumentasi Kondisi Jalan</h2>
+
+            <p class="info">
+                Dokumentasi foto kondisi jalan dari waktu ke waktu.
+            </p>
+
+            <div id="galeriDokumentasi" class="galeri-dokumentasi">
+                <p class="info">Memuat dokumentasi...</p>
+            </div>
+        </section>
+
+        
+        <section class="panel">
+            <h2>Laporkan Kondisi Jalan</h2>
+            <p class="info">
+                Masyarakat dapat mengirimkan laporan jika menemukan
+                kerusakan atau permasalahan pada jalan.
+            </p>
+
+            <form id="formLaporan">
+                <div class="form-group">
+                    <label for="namaPelapor">Nama Pelapor</label>
+                    <input
+                        type="text"
+                        id="namaPelapor"
+                        placeholder="Masukkan nama"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="lokasiLaporan">Lokasi Kerusakan</label>
+                    <input
+                        type="text"
+                        id="lokasiLaporan"
+                        placeholder="Contoh: Jalan bagian dekat balai desa"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="jenisLaporan">Jenis Permasalahan</label>
+                    <select id="jenisLaporan" required>
+                        <option value="">Pilih permasalahan</option>
+                        <option value="Jalan berlubang">Jalan berlubang</option>
+                        <option value="Aspal mengelupas">Aspal mengelupas</option>
+                        <option value="Genangan air">Genangan air</option>
+                        <option value="Drainase bermasalah">Drainase bermasalah</option>
+                        <option value="Lainnya">Lainnya</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="deskripsiLaporan">Deskripsi Laporan</label>
+                    <textarea
+                        id="deskripsiLaporan"
+                        rows="4"
+                        placeholder="Jelaskan kondisi jalan yang ditemukan..."
+                        required
+                    ></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="fotoLaporan">Foto Kondisi Jalan</label>
+                    <input
+                        type="file"
+                        id="fotoLaporan"
+                        accept="image/*"
+                        required
+                    >
+                </div>
+
+                <button type="submit" class="tombol-laporan">
+                    Kirim Laporan
+                </button>
+
+                <p id="statusLaporan"></p>
+            </form>
+        </section>
+
+
+
+        <section class="panel">
+            <h2>Rincian Anggaran</h2>
+
+            <p class="info">
+                Masukkan data sesuai laporan resmi APBDes.
+            </p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Kategori</th>
+                        <th>Anggaran (Rp)</th>
+                        <th>Realisasi (Rp)</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tabelAnggaran">
+                    <tr>
+                        <td colspan="3">Memuat data...</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <button onclick="perbaruiDashboard()">
+                Perbarui Data Dashboard
+            </button>
+
+            <p id="statusData" class="info"></p>
+        </section>
+
+        <section class="panel">
+            <h2>Grafik Realisasi Anggaran</h2>
+
+            <div class="grafik">
+                <div class="bar" id="barRealisasi"></div>
+            </div>
+
+            <p id="keteranganGrafik">
+                Belum ada data realisasi.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Dashboard Transparansi APBDes | Kelompok 4</p>
+    </footer>
+
+
+</body>
+</html>

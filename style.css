@@ -1,0 +1,358 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f6fb;
+    color: #263449;
+}
+
+header {
+    background-color: #193b70;
+    color: white;
+    padding: 30px 40px;
+}
+
+header h1 {
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #dce7f7;
+}
+
+main {
+    padding: 30px 40px;
+}
+
+.ringkasan {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.card {
+    background: white;
+    padding: 23px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.card h3 {
+    font-size: 14px;
+    color: #68778b;
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 23px;
+    font-weight: bold;
+    color: #193b70;
+}
+
+.panel {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.panel h2 {
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.info {
+    color: #68778b;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 14px;
+    border-bottom: 1px solid #e5eaf1;
+    text-align: left;
+}
+
+th {
+    background: #edf2fa;
+    color: #193b70;
+}
+
+input[type="number"] {
+    width: 100%;
+    padding: 9px;
+    border: 1px solid #d5dce6;
+    border-radius: 6px;
+}
+
+button {
+    background: #193b70;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 7px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #285797;
+}
+
+.grafik {
+    background: #e7edf5;
+    width: 100%;
+    height: 25px;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 20px 0 10px;
+}
+
+.bar {
+    width: 0%;
+    height: 100%;
+    background: #2e9d72;
+    transition: width 0.4s;
+}
+
+#keteranganGrafik {
+    color: #68778b;
+    font-size: 14px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #68778b;
+}
+
+@media (max-width: 800px) {
+    .ringkasan {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 500px) {
+    .ringkasan {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Kondisi pembangunan jalan */
+.kondisi-ringkasan {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.kondisi-card {
+    background: #f3f6fb;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.kondisi-card h3 {
+    color: #68778b;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.kondisi-card p {
+    color: #193b70;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.status-jalan {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff4df;
+    padding: 15px 18px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    gap: 10px;
+}
+
+.status-jalan strong {
+    color: #b7791f;
+}
+
+.subjudul {
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.daftar-masalah {
+    padding-left: 22px;
+    line-height: 2;
+    color: #4b5b70;
+}
+
+@media (max-width: 500px) {
+    .kondisi-ringkasan {
+        grid-template-columns: 1fr;
+    }
+
+    .status-jalan {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+/* Galeri dokumentasi jalan */
+.galeri-dokumentasi {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.dokumentasi-kosong {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 40px 20px;
+    background: #f3f6fb;
+    border: 1px dashed #cbd5e1;
+    border-radius: 10px;
+}
+
+.ikon-kosong {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.dokumentasi-kosong h3 {
+    color: #193b70;
+    margin-bottom: 10px;
+}
+
+.dokumentasi-kosong p {
+    color: #68778b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+    .galeri-dokumentasi {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Form laporan masyarakat */
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #193b70;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.tombol-laporan {
+    background: #193b70;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.tombol-laporan:hover {
+    background: #10294f;
+}
+
+#statusLaporan {
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+/* Galeri dokumentasi kondisi jalan */
+.galeri-dokumentasi {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.kartu-dokumentasi {
+    background: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.foto-dokumentasi {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.isi-dokumentasi {
+    padding: 15px;
+}
+
+.isi-dokumentasi h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.isi-dokumentasi p {
+    margin: 8px 0;
+    line-height: 1.5;
+}
+
+.isi-dokumentasi small {
+    display: block;
+    margin-top: 12px;
+    color: #666;
+}
+
+.dokumentasi-kosong {
+    text-align: center;
+    padding: 30px;
+    color: #666;
+}
