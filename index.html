@@ -14,30 +14,38 @@
 <body>
 
     <header>
-        <h1>Dashboard Transparansi APBDes</h1>
-        <p>Informasi Pembangunan Jalan Desa</p>
+        <div class="header-content">
+            <div>
+                <h1 data-i18n="title">Dashboard Transparansi APBDes</h1>
+                <p data-i18n="subtitle">Informasi Pembangunan Jalan Desa</p>
+            </div>
+            <div class="lang-switcher" role="group" aria-label="Language switcher">
+                <button type="button" class="lang-btn active" data-lang="id">ID</button>
+                <button type="button" class="lang-btn" data-lang="en">EN</button>
+            </div>
+        </div>
     </header>
 
     <main>
 
         <section class="ringkasan">
             <div class="card">
-                <h3>Total Anggaran</h3>
+                <h3 data-i18n="card_budget">Total Anggaran</h3>
                 <p>Rp350.000.000</p>
             </div>
 
             <div class="card">
-                <h3>Panjang Jalan</h3>
+                <h3 data-i18n="card_length">Panjang Jalan</h3>
                 <p>1,2 KM</p>
             </div>
 
             <div class="card">
-                <h3>Realisasi Dana</h3>
+                <h3 data-i18n="card_realization">Realisasi Dana</h3>
                 <p id="totalRealisasi">Rp0</p>
             </div>
 
             <div class="card">
-                <h3>Persentase Realisasi</h3>
+                <h3 data-i18n="card_percentage">Persentase Realisasi</h3>
                 <p id="persentase">0%</p>
             </div>
         </section>
@@ -45,70 +53,73 @@
 
         
         <section class="panel">
-            <h2>Dokumentasi Kondisi Jalan</h2>
+            <h2 data-i18n="gallery_title">Dokumentasi Kondisi Jalan</h2>
 
-            <p class="info">
+            <p class="info" data-i18n="gallery_info">
                 Dokumentasi foto kondisi jalan dari waktu ke waktu.
             </p>
 
             <div id="galeriDokumentasi" class="galeri-dokumentasi">
-                <p class="info">Memuat dokumentasi...</p>
+                <p class="info" data-i18n="gallery_loading">Memuat dokumentasi...</p>
             </div>
         </section>
 
         
         <section class="panel">
-            <h2>Laporkan Kondisi Jalan</h2>
-            <p class="info">
+            <h2 data-i18n="report_title">Laporkan Kondisi Jalan</h2>
+            <p class="info" data-i18n="report_info">
                 Masyarakat dapat mengirimkan laporan jika menemukan
                 kerusakan atau permasalahan pada jalan.
             </p>
 
             <form id="formLaporan">
                 <div class="form-group">
-                    <label for="namaPelapor">Nama Pelapor</label>
+                    <label for="namaPelapor" data-i18n="label_name">Nama Pelapor</label>
                     <input
                         type="text"
                         id="namaPelapor"
                         placeholder="Masukkan nama"
+                        data-i18n-placeholder="placeholder_name"
                         required
                     >
                 </div>
 
                 <div class="form-group">
-                    <label for="lokasiLaporan">Lokasi Kerusakan</label>
+                    <label for="lokasiLaporan" data-i18n="label_location">Lokasi Kerusakan</label>
                     <input
                         type="text"
                         id="lokasiLaporan"
                         placeholder="Contoh: Jalan bagian dekat balai desa"
+                        data-i18n-placeholder="placeholder_location"
                         required
                     >
                 </div>
 
                 <div class="form-group">
-                    <label for="jenisLaporan">Jenis Permasalahan</label>
+                    <label for="jenisLaporan" data-i18n="label_type">Jenis Permasalahan</label>
                     <select id="jenisLaporan" required>
-                        <option value="">Pilih permasalahan</option>
-                        <option value="Jalan berlubang">Jalan berlubang</option>
-                        <option value="Aspal mengelupas">Aspal mengelupas</option>
-                        <option value="Genangan air">Genangan air</option>
-                        <option value="Drainase bermasalah">Drainase bermasalah</option>
-                        <option value="Lainnya">Lainnya</option>
+                        <option value="" data-i18n="option_default">Pilih permasalahan</option>
+                        <option value="Jalan berlubang" data-i18n="option_pothole">Jalan berlubang</option>
+                        <option value="Aspal mengelupas" data-i18n="option_peeling">Aspal mengelupas</option>
+                        <option value="Genangan air" data-i18n="option_puddle">Genangan air</option>
+                        <option value="Drainase bermasalah" data-i18n="option_drainage">Drainase bermasalah</option>
+                        <option value="Lainnya" data-i18n="option_other">Lainnya</option>
                     </select>
                 </div>
 
                 <div class="form-group">
-                    <label for="deskripsiLaporan">Deskripsi Laporan</label>
+                    <label for="deskripsiLaporan" data-i18n="label_desc">Deskripsi Laporan</label>
                     <textarea
                         id="deskripsiLaporan"
                         rows="4"
                         placeholder="Jelaskan kondisi jalan yang ditemukan..."
+                        data-i18n-placeholder="placeholder_desc"
                         required
                     ></textarea>
                 </div>
 
                 <div class="form-group">
-                    <label for="fotoLaporan">Foto Kondisi Jalan</label>
+                    <label for="fotoLaporan" data-i18n="label_photo">Foto Kondisi Jalan</label>
                     <input
                         type="file"
                         id="fotoLaporan"
@@ -117,7 +128,7 @@
                     >
                 </div>
 
-                <button type="submit" class="tombol-laporan">
+                <button type="submit" class="tombol-laporan" data-i18n="btn_submit">
                     Kirim Laporan
                 </button>
 
@@ -128,29 +139,29 @@
 
 
         <section class="panel">
-            <h2>Rincian Anggaran</h2>
+            <h2 data-i18n="budget_title">Rincian Anggaran</h2>
 
-            <p class="info">
+            <p class="info" data-i18n="budget_info">
                 Masukkan data sesuai laporan resmi APBDes.
             </p>
 
             <table>
                 <thead>
                     <tr>
-                        <th>Kategori</th>
-                        <th>Anggaran (Rp)</th>
-                        <th>Realisasi (Rp)</th>
+                        <th data-i18n="th_category">Kategori</th>
+                        <th data-i18n="th_budget">Anggaran (Rp)</th>
+                        <th data-i18n="th_realization">Realisasi (Rp)</th>
                     </tr>
                 </thead>
 
                 <tbody id="tabelAnggaran">
                     <tr>
-                        <td colspan="3">Memuat data...</td>
+                        <td colspan="3" data-i18n="table_loading">Memuat data...</td>
                     </tr>
                 </tbody>
             </table>
 
-            <button onclick="perbaruiDashboard()">
+            <button onclick="perbaruiDashboard()" data-i18n="btn_refresh">
                 Perbarui Data Dashboard
             </button>
 
@@ -158,13 +169,13 @@
         </section>
 
         <section class="panel">
-            <h2>Grafik Realisasi Anggaran</h2>
+            <h2 data-i18n="chart_title">Grafik Realisasi Anggaran</h2>
 
             <div class="grafik">
                 <div class="bar" id="barRealisasi"></div>
             </div>
 
-            <p id="keteranganGrafik">
+            <p id="keteranganGrafik" data-i18n="chart_empty">
                 Belum ada data realisasi.
             </p>
         </section>
@@ -172,7 +183,7 @@
     </main>
 
     <footer>
-        <p>Dashboard Transparansi APBDes | Kelompok 4</p>
+        <p data-i18n="footer_text">Dashboard Transparansi APBDes | Kelompok 4</p>
     </footer>
 
 
